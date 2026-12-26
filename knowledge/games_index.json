@@ -1,6 +1,6 @@
 {
-  "total_games": 1535,
-  "last_update": "2026-12-25T06:05:55.477005",
+  "total_games": 1541,
+  "last_update": "2026-12-26T06:05:33.186111",
   "games_index": [
     {
       "index": 0,
@@ -16886,6 +16886,72 @@
       "opening": "C45: Scotch Game 3...exd4 4.Nxd4 Nxd4 5.Qxd4",
       "time_control": "600",
       "url": "https://www.chess.com/game/live/187836407926"
+    },
+    {
+      "index": 1535,
+      "date": "2026.12.25",
+      "opponent": "Eswanth7799",
+      "white": "Eswanth7799",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "C22: Center Game Accepted Paulsen Berger Variation 5.Nc3 Bb4 6.Bd2 O O",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/190739899746"
+    },
+    {
+      "index": 1536,
+      "date": "2026.12.25",
+      "opponent": "Gil1001",
+      "white": "Gil1001",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "C30: Kings Gambit Declined Queens Knight Defense 3.Nf3",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/190743835686"
+    },
+    {
+      "index": 1537,
+      "date": "2026.12.25",
+      "opponent": "BASAVA1995",
+      "white": "sergioquesadas",
+      "black": "BASAVA1995",
+      "result": "unknown",
+      "opening": "D05: Colle System 3...e6 4.Bd3",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/190744202460"
+    },
+    {
+      "index": 1538,
+      "date": "2026.12.25",
+      "opponent": "KokanovaNadija43",
+      "white": "KokanovaNadija43",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "C42: Petrovs Defense Classical Variation",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/190745481850"
+    },
+    {
+      "index": 1539,
+      "date": "2026.12.25",
+      "opponent": "Pedot73",
+      "white": "sergioquesadas",
+      "black": "Pedot73",
+      "result": "unknown",
+      "opening": "A40: Queens Pawn Opening Horwitz Defense 2.Bf4",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/190746682162"
+    },
+    {
+      "index": 1540,
+      "date": "2026.12.25",
+      "opponent": "arjun1168",
+      "white": "arjun1168",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "C48: Four Knights Game Spanish Variation 4...d6",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/190750133006"
     }
   ]
 }

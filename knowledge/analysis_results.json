@@ -1,7 +1,7 @@
 {
   "username": "sergioquesadas",
-  "total_games": 1535,
-  "analysis_date": "2026-12-25T06:05:55.433587",
+  "total_games": 1541,
+  "analysis_date": "2026-12-26T06:05:33.125946",
   "openings": {
     "white": {
       "ECO C43": {
@@ -13,12 +13,12 @@
         "loss_rate": 50.0
       },
       "ECO A40": {
-        "wins": 39,
+        "wins": 40,
         "losses": 32,
         "draws": 3,
-        "total": 74,
-        "win_rate": 52.7,
-        "loss_rate": 43.2
+        "total": 75,
+        "win_rate": 53.3,
+        "loss_rate": 42.7
       },
       "ECO C21": {
         "wins": 1,
@@ -382,11 +382,11 @@
       },
       "ECO D05": {
         "wins": 1,
-        "losses": 0,
+        "losses": 1,
         "draws": 0,
-        "total": 1,
-        "win_rate": 100.0,
-        "loss_rate": 0.0
+        "total": 2,
+        "win_rate": 50.0,
+        "loss_rate": 50.0
       },
       "ECO B28": {
         "wins": 1,
@@ -655,12 +655,12 @@
         "loss_rate": 50.0
       },
       "ECO C22": {
-        "wins": 7,
+        "wins": 8,
         "losses": 4,
         "draws": 0,
-        "total": 11,
-        "win_rate": 63.6,
-        "loss_rate": 36.4
+        "total": 12,
+        "win_rate": 66.7,
+        "loss_rate": 33.3
       },
       "ECO C41": {
         "wins": 1,
@@ -727,12 +727,12 @@
         "loss_rate": 50.0
       },
       "ECO C30": {
-        "wins": 5,
+        "wins": 6,
         "losses": 8,
         "draws": 0,
-        "total": 13,
-        "win_rate": 38.5,
-        "loss_rate": 61.5
+        "total": 14,
+        "win_rate": 42.9,
+        "loss_rate": 57.1
       },
       "ECO C55": {
         "wins": 24,
@@ -776,11 +776,11 @@
       },
       "ECO C42": {
         "wins": 11,
-        "losses": 4,
+        "losses": 5,
         "draws": 1,
-        "total": 16,
-        "win_rate": 68.8,
-        "loss_rate": 25.0
+        "total": 17,
+        "win_rate": 64.7,
+        "loss_rate": 29.4
       },
       "ECO A23": {
         "wins": 1,
@@ -1015,12 +1015,12 @@
         "loss_rate": 100.0
       },
       "ECO C48": {
-        "wins": 5,
+        "wins": 6,
         "losses": 3,
         "draws": 0,
-        "total": 8,
-        "win_rate": 62.5,
-        "loss_rate": 37.5
+        "total": 9,
+        "win_rate": 66.7,
+        "loss_rate": 33.3
       },
       "ECO D26": {
         "wins": 0,
@@ -1274,10 +1274,10 @@
   },
   "time_controls": {
     "rapid": {
-      "wins": 756,
-      "losses": 707,
+      "wins": 760,
+      "losses": 709,
       "draws": 59,
-      "total": 1522,
+      "total": 1528,
       "win_rate": 49.7
     },
     "daily": {
@@ -1318,8 +1318,8 @@
       }
     ],
     "ending_types": {
-      "win": 766,
-      "resigned": 475,
+      "win": 770,
+      "resigned": 477,
       "checkmated": 150,
       "timeout": 82,
       "repetition": 27,
@@ -1332,10 +1332,10 @@
   },
   "rating_progress": {
     "current_ratings": {
-      "rapid": 1190,
+      "rapid": 1210,
       "daily": 1040
     },
-    "total_games_tracked": 1535
+    "total_games_tracked": 1541
   },
   "weaknesses": {
     "identified_weaknesses": [

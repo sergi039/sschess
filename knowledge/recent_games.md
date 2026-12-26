@@ -4,6 +4,12 @@
 
 | Date | Opponent | Rating | Color | Result | Opening | Time Control | Link |
 |------|----------|--------|-------|--------|---------|--------------|------|
+| 2026-12-25 | arjun1168 | 1181 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/190750133006) |
+| 2026-12-25 | Pedot73 | 1206 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/190746682162) |
+| 2026-12-25 | KokanovaNadija43 | 1227 | ⚫ | ❌ Lost | Unknown | Rapid | [View](https://www.chess.com/game/live/190745481850) |
+| 2026-12-25 | BASAVA1995 | 1230 | ⚪ | ❌ Lost | Unknown | Rapid | [View](https://www.chess.com/game/live/190744202460) |
+| 2026-12-25 | Gil1001 | 1189 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/190743835686) |
+| 2026-12-25 | Eswanth7799 | 1181 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/190739899746) |
 | 2026-11-23 | badomad | 1185 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/187836407926) |
 | 2026-11-23 | Ngducanhk | 1199 | ⚫ | ❌ Lost | Unknown | Rapid | [View](https://www.chess.com/game/live/187836149740) |
 | 2026-11-23 | Shinobu_Kocho3 | 1190 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/187835897804) |
@@ -18,16 +24,10 @@
 | 2026-11-02 | wannaLMP | 1189 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/186396924502) |
 | 2026-11-02 | DNOALEE | 1236 | ⚫ | ❌ Lost | Unknown | Rapid | [View](https://www.chess.com/game/live/186396748294) |
 | 2026-11-01 | Amr1988_4 | 1216 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/186341265010) |
-| 2026-11-01 | time900 | 1182 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/186340693108) |
-| 2026-11-01 | triganonkhongcotuoi | 1222 | ⚪ | ❌ Lost | Unknown | Rapid | [View](https://www.chess.com/game/live/186337354372) |
-| 2026-11-01 | tripathi52 | 1210 | ⚫ | ❌ Lost | Unknown | Rapid | [View](https://www.chess.com/game/live/186336717588) |
-| 2026-11-01 | Mohmeddiab888 | 1220 | ⚪ | ❌ Lost | Unknown | Rapid | [View](https://www.chess.com/game/live/186335536798) |
-| 2026-10-31 | SarathKrish0516 | 1221 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/186276800088) |
-| 2026-10-08 | VidyanandVijay | 1201 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/184988634570) |
 
 
 ## Quick Stats from Recent Games
 
-- **Record:** 8W / 10L / 2D
-- **Win rate:** 40.0%
-- **Most faced:** badomad (1 games)
+- **Record:** 9W / 9L / 2D
+- **Win rate:** 45.0%
+- **Most faced:** arjun1168 (1 games)
