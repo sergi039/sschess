@@ -4,6 +4,14 @@
 
 | Date | Opponent | Rating | Color | Result | Opening | Time Control | Link |
 |------|----------|--------|-------|--------|---------|--------------|------|
+| 2026-12-26 | BenJonas | 1200 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/190916227036) |
+| 2026-12-26 | allenmat2k | 1246 | ⚫ | ❌ Lost | Unknown | Rapid | [View](https://www.chess.com/game/live/190906661506) |
+| 2026-12-26 | Franco_Mx84 | 1220 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/190906088966) |
+| 2026-12-26 | Viru-Se-Takkar | 1198 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/190880382510) |
+| 2026-12-26 | Adel_Khuder | 1206 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/190871882846) |
+| 2026-12-26 | basilisk110 | 1227 | ⚫ | ❌ Lost | Unknown | Rapid | [View](https://www.chess.com/game/live/190869782064) |
+| 2026-12-26 | drkhan1969 | 1197 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/190866714124) |
+| 2026-12-26 | surdangkhoa12 | 1201 | ⚫ | ❌ Lost | Unknown | Rapid | [View](https://www.chess.com/game/live/190863735496) |
 | 2026-12-25 | arjun1168 | 1181 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/190750133006) |
 | 2026-12-25 | Pedot73 | 1206 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/190746682162) |
 | 2026-12-25 | KokanovaNadija43 | 1227 | ⚫ | ❌ Lost | Unknown | Rapid | [View](https://www.chess.com/game/live/190745481850) |
@@ -16,18 +24,10 @@
 | 2026-11-23 | Moatlhodi79 | 1219 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/187834101236) |
 | 2026-11-23 | thevandalhsn | 1235 | ⚪ | ❌ Lost | Unknown | Rapid | [View](https://www.chess.com/game/live/187833472222) |
 | 2026-11-20 | dodoilgatino | 1217 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/187617750944) |
-| 2026-11-16 | Shohruh1519 | 1250 | ⚪ | ❌ Lost | Unknown | Rapid | [View](https://www.chess.com/game/live/187321027746) |
-| 2026-11-08 | levan393 | 1205 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/186770253222) |
-| 2026-11-08 | Ansha392 | 1210 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/186769150764) |
-| 2026-11-08 | Kurushetra2866 | 1209 | ⚫ | ❌ Lost | Unknown | Rapid | [View](https://www.chess.com/game/live/186768665806) |
-| 2026-11-02 | jfriedman9 | 1214 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/186397399592) |
-| 2026-11-02 | wannaLMP | 1189 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/186396924502) |
-| 2026-11-02 | DNOALEE | 1236 | ⚫ | ❌ Lost | Unknown | Rapid | [View](https://www.chess.com/game/live/186396748294) |
-| 2026-11-01 | Amr1988_4 | 1216 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/186341265010) |
 
 
 ## Quick Stats from Recent Games
 
-- **Record:** 9W / 9L / 2D
-- **Win rate:** 45.0%
-- **Most faced:** arjun1168 (1 games)
+- **Record:** 10W / 9L / 1D
+- **Win rate:** 50.0%
+- **Most faced:** BenJonas (1 games)

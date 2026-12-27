@@ -1,6 +1,6 @@
 {
-  "total_games": 1541,
-  "last_update": "2026-12-26T06:05:33.186111",
+  "total_games": 1549,
+  "last_update": "2026-12-27T06:05:29.366123",
   "games_index": [
     {
       "index": 0,
@@ -16952,6 +16952,94 @@
       "opening": "C48: Four Knights Game Spanish Variation 4...d6",
       "time_control": "600",
       "url": "https://www.chess.com/game/live/190750133006"
+    },
+    {
+      "index": 1541,
+      "date": "2026.12.26",
+      "opponent": "surdangkhoa12",
+      "white": "surdangkhoa12",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "C55: Italian Game Two Knights Modern Bishops Opening 4...Be7",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/190863735496"
+    },
+    {
+      "index": 1542,
+      "date": "2026.12.26",
+      "opponent": "drkhan1969",
+      "white": "sergioquesadas",
+      "black": "drkhan1969",
+      "result": "unknown",
+      "opening": "D02: Queens Pawn Opening Zukertort Chigorin Variation",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/190866714124"
+    },
+    {
+      "index": 1543,
+      "date": "2026.12.26",
+      "opponent": "basilisk110",
+      "white": "basilisk110",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "C47: Four Knights Game Italian Variation",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/190869782064"
+    },
+    {
+      "index": 1544,
+      "date": "2026.12.26",
+      "opponent": "Adel_Khuder",
+      "white": "sergioquesadas",
+      "black": "Adel_Khuder",
+      "result": "unknown",
+      "opening": "A45: Indian Game 2.Bf4 e6 3.e3 d5 4.Bd3",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/190871882846"
+    },
+    {
+      "index": 1545,
+      "date": "2026.12.26",
+      "opponent": "Viru-Se-Takkar",
+      "white": "sergioquesadas",
+      "black": "Viru-Se-Takkar",
+      "result": "unknown",
+      "opening": "A40: Queens Pawn Opening 1...c6",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/190880382510"
+    },
+    {
+      "index": 1546,
+      "date": "2026.12.26",
+      "opponent": "Franco_Mx84",
+      "white": "Franco_Mx84",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "C45: Scotch Game Goring Main Line 6.Bc4 d6",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/190906088966"
+    },
+    {
+      "index": 1547,
+      "date": "2026.12.26",
+      "opponent": "allenmat2k",
+      "white": "allenmat2k",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "D00: Queens Pawn Opening Accelerated London System...3.e3 c6 4.c4 e6 5.Nc3",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/190906661506"
+    },
+    {
+      "index": 1548,
+      "date": "2026.12.26",
+      "opponent": "BenJonas",
+      "white": "sergioquesadas",
+      "black": "BenJonas",
+      "result": "unknown",
+      "opening": "D02: London System 3...Bf5 4.e3 e6 5.Bd3",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/190916227036"
     }
   ]
 }
