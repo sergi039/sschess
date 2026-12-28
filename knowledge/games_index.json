@@ -1,6 +1,6 @@
 {
-  "total_games": 1549,
-  "last_update": "2026-12-27T06:05:29.366123",
+  "total_games": 1552,
+  "last_update": "2026-12-28T06:08:21.856567",
   "games_index": [
     {
       "index": 0,
@@ -17040,6 +17040,39 @@
       "opening": "D02: London System 3...Bf5 4.e3 e6 5.Bd3",
       "time_control": "600",
       "url": "https://www.chess.com/game/live/190916227036"
+    },
+    {
+      "index": 1549,
+      "date": "2026.12.27",
+      "opponent": "ThorGThunder",
+      "white": "sergioquesadas",
+      "black": "ThorGThunder",
+      "result": "unknown",
+      "opening": "D00: Queens Pawn Opening Accelerated London System 2...Nf6 3.e3 Bf5",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/190966265538"
+    },
+    {
+      "index": 1550,
+      "date": "2026.12.27",
+      "opponent": "Rpaja",
+      "white": "Rpaja",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "C47: Four Knights Game",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/190968887492"
+    },
+    {
+      "index": 1551,
+      "date": "2026.12.28",
+      "opponent": "Greenie1534",
+      "white": "Greenie1534",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "D02: Queens Pawn Opening Zukertort Chigorin Variation 3.Bf4 Nf6 4.e3",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191044097590"
     }
   ]
 }
