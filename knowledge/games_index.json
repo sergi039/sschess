@@ -1,6 +1,6 @@
 {
-  "total_games": 1552,
-  "last_update": "2026-12-28T06:08:21.856567",
+  "total_games": 1585,
+  "last_update": "2026-12-29T06:06:53.605792",
   "games_index": [
     {
       "index": 0,
@@ -17073,6 +17073,369 @@
       "opening": "D02: Queens Pawn Opening Zukertort Chigorin Variation 3.Bf4 Nf6 4.e3",
       "time_control": "600",
       "url": "https://www.chess.com/game/live/191044097590"
+    },
+    {
+      "index": 1552,
+      "date": "2026.12.28",
+      "opponent": "slowplqyer",
+      "white": "sergioquesadas",
+      "black": "slowplqyer",
+      "result": "unknown",
+      "opening": "D02: Queens Pawn Opening Zukertort Variation 2...c6 3.Bf4",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191059867412"
+    },
+    {
+      "index": 1553,
+      "date": "2026.12.28",
+      "opponent": "AbBaqi",
+      "white": "AbBaqi",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "C42: Petrovs Defense Classical Variation",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191059930500"
+    },
+    {
+      "index": 1554,
+      "date": "2026.12.28",
+      "opponent": "christopherkrikkio",
+      "white": "sergioquesadas",
+      "black": "christopherkrikkio",
+      "result": "unknown",
+      "opening": "D00: Queens Pawn Opening Accelerated London System 2...e6 3.e3",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191061594766"
+    },
+    {
+      "index": 1555,
+      "date": "2026.12.28",
+      "opponent": "vitali19889",
+      "white": "sergioquesadas",
+      "black": "vitali19889",
+      "result": "unknown",
+      "opening": "B07: Pirc Defense Maroczy Defense 3.dxe5",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191062302688"
+    },
+    {
+      "index": 1556,
+      "date": "2026.12.28",
+      "opponent": "Chessmaster_Stepan_K",
+      "white": "Chessmaster_Stepan_K",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "C45: Scotch Game 3...exd4 4.Nxd4 Nxd4 5.Qxd4",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191062892636"
+    },
+    {
+      "index": 1557,
+      "date": "2026.12.28",
+      "opponent": "Sito-Pervan",
+      "white": "sergioquesadas",
+      "black": "Sito-Pervan",
+      "result": "unknown",
+      "opening": "D02: Queens Pawn Opening Zukertort Variation 2...Bf5 3.Bf4 e6 4.e3",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191063340158"
+    },
+    {
+      "index": 1558,
+      "date": "2026.12.28",
+      "opponent": "Kepano75",
+      "white": "Kepano75",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "A40: Queens Pawn Opening Mikenas Defense 2.Nf3 d6 3.c4",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191064334972"
+    },
+    {
+      "index": 1559,
+      "date": "2026.12.28",
+      "opponent": "Rajibahmed22",
+      "white": "sergioquesadas",
+      "black": "Rajibahmed22",
+      "result": "unknown",
+      "opening": "A40: Modern Defense with 1 d4 2.Bf4 Bg7 3.e3",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191064531476"
+    },
+    {
+      "index": 1560,
+      "date": "2026.12.28",
+      "opponent": "RB_DAKU",
+      "white": "RB_DAKU",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "C30: Kings Gambit Declined Queens Knight Defense 3.Nf3",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191065552226"
+    },
+    {
+      "index": 1561,
+      "date": "2026.12.28",
+      "opponent": "majorelle123",
+      "white": "majorelle123",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "C24: Bishops Opening Berlin Defense 3.d3 d5 4.exd5 Nxd5",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191066032172"
+    },
+    {
+      "index": 1562,
+      "date": "2026.12.28",
+      "opponent": "AndreyVoltage",
+      "white": "sergioquesadas",
+      "black": "AndreyVoltage",
+      "result": "unknown",
+      "opening": "D02: Queens Pawn Opening Zukertort Variation 2...e6 3.Bf4 c5 4.e3",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191074729524"
+    },
+    {
+      "index": 1563,
+      "date": "2026.12.28",
+      "opponent": "Prodi007",
+      "white": "sergioquesadas",
+      "black": "Prodi007",
+      "result": "unknown",
+      "opening": "D00: Queens Pawn Opening Accelerated London System 2...c6 3.e3",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191075654518"
+    },
+    {
+      "index": 1564,
+      "date": "2026.12.28",
+      "opponent": "SENY26322",
+      "white": "SENY26322",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "C57: Italian Game Knight Attack Normal Variation 5.exd5",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191076426540"
+    },
+    {
+      "index": 1565,
+      "date": "2026.12.28",
+      "opponent": "UltraInstinct2000",
+      "white": "UltraInstinct2000",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "D02: Queens Pawn Opening Zukertort Chigorin Variation",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191076523006"
+    },
+    {
+      "index": 1566,
+      "date": "2026.12.28",
+      "opponent": "leykabIu",
+      "white": "sergioquesadas",
+      "black": "leykabIu",
+      "result": "unknown",
+      "opening": "A40: Modern Defense with 1 d4",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191077956302"
+    },
+    {
+      "index": 1567,
+      "date": "2026.12.28",
+      "opponent": "67bobbing67",
+      "white": "67bobbing67",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "C62: Ruy Lopez Opening Old Steinitz Defense 4.O O",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191078914576"
+    },
+    {
+      "index": 1568,
+      "date": "2026.12.28",
+      "opponent": "diversetenet79",
+      "white": "sergioquesadas",
+      "black": "diversetenet79",
+      "result": "unknown",
+      "opening": "D00: Queens Pawn Opening Accelerated London System 2...e6 3.e3",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191079244846"
+    },
+    {
+      "index": 1569,
+      "date": "2026.12.28",
+      "opponent": "fyyron",
+      "white": "sergioquesadas",
+      "black": "fyyron",
+      "result": "unknown",
+      "opening": "A40: Englund Gambit 2.dxe5 Nc6 3.Nf3 Qe7",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191080987360"
+    },
+    {
+      "index": 1570,
+      "date": "2026.12.28",
+      "opponent": "jules957",
+      "white": "jules957",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "C58: Italian Game Knight Attack Polerio Bishop Check Line 6...c6 7.dxc6 bxc6",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191081075314"
+    },
+    {
+      "index": 1571,
+      "date": "2026.12.28",
+      "opponent": "ShaktawatRajveer",
+      "white": "sergioquesadas",
+      "black": "ShaktawatRajveer",
+      "result": "unknown",
+      "opening": "D02: Queens Pawn Opening Zukertort Chigorin Variation 3.Bf4 Bf5 4.e3 e6",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191082754724"
+    },
+    {
+      "index": 1572,
+      "date": "2026.12.28",
+      "opponent": "shajikv77",
+      "white": "shajikv77",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "D00: Queens Pawn Opening Chigorin Variation 2...Nf6 3.Bf4",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191082924392"
+    },
+    {
+      "index": 1573,
+      "date": "2026.12.28",
+      "opponent": "tibagnes",
+      "white": "tibagnes",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "C25: Vienna Game Max Lange Defense",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191116181128"
+    },
+    {
+      "index": 1574,
+      "date": "2026.12.28",
+      "opponent": "tibagnes",
+      "white": "sergioquesadas",
+      "black": "tibagnes",
+      "result": "unknown",
+      "opening": "D02: Queens Pawn Opening Zukertort Chigorin Variation 3.Bf4 Nf6 4.e3",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191116700404"
+    },
+    {
+      "index": 1575,
+      "date": "2026.12.28",
+      "opponent": "tibagnes",
+      "white": "tibagnes",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "A01: Nimzowitsch Larsen Attack Modern Variation",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191117386114"
+    },
+    {
+      "index": 1576,
+      "date": "2026.12.28",
+      "opponent": "tibagnes",
+      "white": "sergioquesadas",
+      "black": "tibagnes",
+      "result": "unknown",
+      "opening": "A40: Modern Defense with 1 d4 2.Bf4",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191118243502"
+    },
+    {
+      "index": 1577,
+      "date": "2026.12.28",
+      "opponent": "tibagnes",
+      "white": "tibagnes",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "A00: Van Geet Opening Reversed Nimzowitsch Variation 2.b3 d5",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191119144820"
+    },
+    {
+      "index": 1578,
+      "date": "2026.12.28",
+      "opponent": "tibagnes",
+      "white": "sergioquesadas",
+      "black": "tibagnes",
+      "result": "unknown",
+      "opening": "D00: Queens Pawn Opening Accelerated London System 2...Nf6 3.e3",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191119258804"
+    },
+    {
+      "index": 1579,
+      "date": "2026.12.28",
+      "opponent": "tibagnes",
+      "white": "tibagnes",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "A00: Van Geet Opening 1...d5",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191120010856"
+    },
+    {
+      "index": 1580,
+      "date": "2026.12.28",
+      "opponent": "tibagnes",
+      "white": "sergioquesadas",
+      "black": "tibagnes",
+      "result": "unknown",
+      "opening": "D00: Queens Pawn Opening Accelerated London System 2...Nc6",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191120438288"
+    },
+    {
+      "index": 1581,
+      "date": "2026.12.28",
+      "opponent": "tibagnes",
+      "white": "tibagnes",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "A00: Van Geet Opening Reversed Nimzowitsch Variation",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191120857212"
+    },
+    {
+      "index": 1582,
+      "date": "2026.12.28",
+      "opponent": "tibagnes",
+      "white": "sergioquesadas",
+      "black": "tibagnes",
+      "result": "unknown",
+      "opening": "D02: London System 3...Bf5 4.e3",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191121052150"
+    },
+    {
+      "index": 1583,
+      "date": "2026.12.28",
+      "opponent": "tibagnes",
+      "white": "tibagnes",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "D00: Queens Pawn Opening Chigorin Variation",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191121237666"
+    },
+    {
+      "index": 1584,
+      "date": "2026.12.28",
+      "opponent": "biploveschess",
+      "white": "sergioquesadas",
+      "black": "biploveschess",
+      "result": "unknown",
+      "opening": "D02: Queens Pawn Opening Zukertort Variation...3.Bf4 e6 4.e3 Bd6",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191124018410"
     }
   ]
 }
