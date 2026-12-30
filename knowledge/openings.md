@@ -1,17 +1,17 @@
 # Opening Repertoire Analysis
 
-*Based on 1585 games*
+*Based on 1594 games*
 
 ## Playing as White
 
 | Opening | Games | Win Rate | Performance |
 |---------|-------|----------|-------------|
 | ECO D00 | 172 | 59.9% | 🟡 103W/65L/4D |
-| ECO A40 | 80 | 55.0% | 🟡 44W/33L/3D |
+| ECO A40 | 82 | 56.1% | 🟡 46W/33L/3D |
 | ECO A45 | 51 | 49.0% | 🟡 25W/26L/0D |
 | ECO C45 | 50 | 48.0% | 🟡 24W/26L/0D |
 | ECO C41 | 43 | 48.8% | 🟡 21W/22L/0D |
-| ECO D02 | 36 | 58.3% | 🟡 21W/13L/2D |
+| ECO D02 | 38 | 60.5% | 🟢 23W/13L/2D |
 | ECO B01 | 35 | 57.1% | 🟡 20W/12L/3D |
 | ECO C40 | 32 | 59.4% | 🟡 19W/11L/2D |
 | ECO B00 | 24 | 54.2% | 🟡 13W/10L/1D |
@@ -22,15 +22,15 @@
 | Opening | Games | Win Rate | Performance |
 |---------|-------|----------|-------------|
 | ECO C47 | 65 | 47.7% | 🟡 31W/27L/7D |
-| ECO C55 | 61 | 39.3% | 🔴 24W/36L/1D |
-| ECO C20 | 50 | 46.0% | 🟡 23W/23L/4D |
+| ECO C55 | 62 | 38.7% | 🔴 24W/37L/1D |
+| ECO C20 | 51 | 45.1% | 🟡 23W/24L/4D |
 | ECO D00 | 46 | 39.1% | 🔴 18W/26L/2D |
-| ECO C45 | 45 | 48.9% | 🟡 22W/20L/3D |
+| ECO C45 | 46 | 50.0% | 🟡 23W/20L/3D |
 | ECO B01 | 35 | 57.1% | 🟢 20W/15L/0D |
+| ECO A00 | 33 | 45.5% | 🟡 15W/17L/1D |
 | ECO C57 | 33 | 42.4% | 🟡 14W/17L/2D |
-| ECO A00 | 32 | 43.8% | 🟡 14W/17L/1D |
 | ECO D02 | 26 | 46.2% | 🟡 12W/14L/0D |
-| ECO C24 | 23 | 47.8% | 🟡 11W/11L/1D |
+| ECO C24 | 24 | 50.0% | 🟡 12W/11L/1D |
 
 ## Recommendations
 

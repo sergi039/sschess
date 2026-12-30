@@ -1,6 +1,6 @@
 {
-  "total_games": 1585,
-  "last_update": "2026-12-29T06:06:53.605792",
+  "total_games": 1594,
+  "last_update": "2026-12-30T06:06:00.229986",
   "games_index": [
     {
       "index": 0,
@@ -17436,6 +17436,105 @@
       "opening": "D02: Queens Pawn Opening Zukertort Variation...3.Bf4 e6 4.e3 Bd6",
       "time_control": "600",
       "url": "https://www.chess.com/game/live/191124018410"
+    },
+    {
+      "index": 1585,
+      "date": "2026.12.29",
+      "opponent": "JP083",
+      "white": "sergioquesadas",
+      "black": "JP083",
+      "result": "unknown",
+      "opening": "D02: London System 3...Bf5 4.e3 e6 5.Bd3",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191153354748"
+    },
+    {
+      "index": 1586,
+      "date": "2026.12.29",
+      "opponent": "shankarrag",
+      "white": "shankarrag",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "C55: Italian Game Two Knights Modern Bishops Opening 4...d5 5.exd5 Nxd5",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191153562220"
+    },
+    {
+      "index": 1587,
+      "date": "2026.12.29",
+      "opponent": "Ndm_776",
+      "white": "sergioquesadas",
+      "black": "Ndm_776",
+      "result": "unknown",
+      "opening": "A40: English Defense",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191185415438"
+    },
+    {
+      "index": 1588,
+      "date": "2026.12.29",
+      "opponent": "gully53",
+      "white": "gully53",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "A00: Kings Fianchetto Opening 1...e5 2.Bg2 d5",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191202270766"
+    },
+    {
+      "index": 1589,
+      "date": "2026.12.29",
+      "opponent": "olanrewajuokuns",
+      "white": "olanrewajuokuns",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "C20: Kings Pawn Opening 1...e5",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191203411902"
+    },
+    {
+      "index": 1590,
+      "date": "2026.12.29",
+      "opponent": "1bodong",
+      "white": "sergioquesadas",
+      "black": "1bodong",
+      "result": "unknown",
+      "opening": "A40: Queens Pawn Opening",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191203949836"
+    },
+    {
+      "index": 1591,
+      "date": "2026.12.29",
+      "opponent": "1bodong",
+      "white": "1bodong",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "C45: Scotch Game Scotch Gambit Dubois Reti Defense",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191204599536"
+    },
+    {
+      "index": 1592,
+      "date": "2026.12.29",
+      "opponent": "1bodong",
+      "white": "sergioquesadas",
+      "black": "1bodong",
+      "result": "unknown",
+      "opening": "D02: Queens Pawn Opening Zukertort Variation 2...e6 3.Bf4",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191205172944"
+    },
+    {
+      "index": 1593,
+      "date": "2026.12.29",
+      "opponent": "1bodong",
+      "white": "1bodong",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "C24: Bishops Opening Berlin Defense",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191205939970"
     }
   ]
 }

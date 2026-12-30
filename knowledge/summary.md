@@ -1,24 +1,24 @@
 # Chess Performance Summary for sergioquesadas
 
-*Last updated: December 29, 2026 at 06:06*
+*Last updated: December 30, 2026 at 06:06*
 
 ## Overview
 
-Total games analyzed: **1585**
+Total games analyzed: **1594**
 
 ## Current Ratings
 
 | Time Control | Rating |
 |--------------|--------|
 | Daily | **1040** |
-| Rapid | **1316** |
+| Rapid | **1355** |
 
 ## Performance by Time Control
 
 ### Rapid
-- Games: 1572
-- Win rate: 50.2%
-- Record: 789W / 724L / 59D
+- Games: 1581
+- Win rate: 50.3%
+- Record: 796W / 726L / 59D
 
 ### Daily
 - Games: 13
@@ -27,16 +27,16 @@ Total games analyzed: **1585**
 
 ## Recent Performance
 
-Last 20 games: **12/20** wins (60% win rate)
+Last 20 games: **14/20** wins (70% win rate)
 
 ## Time Management
 
-- Games lost on time: 85 (5.4%)
+- Games lost on time: 85 (5.3%)
 
 ### Most Common Game Endings
 
-- Win: 799 games
-- Resigned: 486 games
+- Win: 806 games
+- Resigned: 488 games
 - Checkmated: 153 games
 - Timeout: 85 games
 - Repetition: 27 games
