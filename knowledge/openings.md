@@ -1,13 +1,13 @@
 # Opening Repertoire Analysis
 
-*Based on 1594 games*
+*Based on 1596 games*
 
 ## Playing as White
 
 | Opening | Games | Win Rate | Performance |
 |---------|-------|----------|-------------|
 | ECO D00 | 172 | 59.9% | 🟡 103W/65L/4D |
-| ECO A40 | 82 | 56.1% | 🟡 46W/33L/3D |
+| ECO A40 | 83 | 56.6% | 🟡 47W/33L/3D |
 | ECO A45 | 51 | 49.0% | 🟡 25W/26L/0D |
 | ECO C45 | 50 | 48.0% | 🟡 24W/26L/0D |
 | ECO C41 | 43 | 48.8% | 🟡 21W/22L/0D |
@@ -21,7 +21,7 @@
 
 | Opening | Games | Win Rate | Performance |
 |---------|-------|----------|-------------|
-| ECO C47 | 65 | 47.7% | 🟡 31W/27L/7D |
+| ECO C47 | 66 | 48.5% | 🟡 32W/27L/7D |
 | ECO C55 | 62 | 38.7% | 🔴 24W/37L/1D |
 | ECO C20 | 51 | 45.1% | 🟡 23W/24L/4D |
 | ECO D00 | 46 | 39.1% | 🔴 18W/26L/2D |
@@ -38,5 +38,5 @@
 - **ECO D00** - 59.9% win rate in 172 games
 
 ### Continue with Black:
-- **ECO C47** - 47.7% win rate in 65 games
+- **ECO C47** - 48.5% win rate in 66 games
 

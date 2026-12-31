@@ -68,8 +68,8 @@
 
 ## Specific Openings to Study
 
-- **ECO A40** (as white): 40.2% loss rate in 82 games
 - **ECO B07** (as white): 42.9% loss rate in 7 games
 - **ECO C41** (as white): 51.2% loss rate in 43 games
 - **ECO B13** (as white): 60.0% loss rate in 5 games
 - **ECO B10** (as white): 54.5% loss rate in 11 games
+- **ECO C44** (as white): 60.0% loss rate in 5 games

@@ -1,6 +1,6 @@
 {
-  "total_games": 1594,
-  "last_update": "2026-12-30T06:06:00.229986",
+  "total_games": 1596,
+  "last_update": "2026-12-31T06:06:06.325238",
   "games_index": [
     {
       "index": 0,
@@ -17535,6 +17535,28 @@
       "opening": "C24: Bishops Opening Berlin Defense",
       "time_control": "600",
       "url": "https://www.chess.com/game/live/191205939970"
+    },
+    {
+      "index": 1594,
+      "date": "2026.12.30",
+      "opponent": "bangsok",
+      "white": "bangsok",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "C47: Four Knights Game Italian Variation",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191294247394"
+    },
+    {
+      "index": 1595,
+      "date": "2026.12.30",
+      "opponent": "Nosthadim",
+      "white": "sergioquesadas",
+      "black": "Nosthadim",
+      "result": "unknown",
+      "opening": "A40: Modern Defense with 1 d4 2.Bf4",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191295008996"
     }
   ]
 }
