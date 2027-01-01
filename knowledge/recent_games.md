@@ -4,6 +4,8 @@
 
 | Date | Opponent | Rating | Color | Result | Opening | Time Control | Link |
 |------|----------|--------|-------|--------|---------|--------------|------|
+| 2026-12-31 | 1looktwice | 1357 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191388256856) |
+| 2026-12-31 | GeoffBond7 | 1374 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191385384892) |
 | 2026-12-30 | Nosthadim | 1344 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191295008996) |
 | 2026-12-30 | bangsok | 1325 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191294247394) |
 | 2026-12-29 | 1bodong | 1290 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191205939970) |
@@ -22,12 +24,10 @@
 | 2026-12-28 | tibagnes | 1265 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191120438288) |
 | 2026-12-28 | tibagnes | 1272 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191120010856) |
 | 2026-12-28 | tibagnes | 1280 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191119258804) |
-| 2026-12-28 | tibagnes | 1288 | ⚫ | ❌ Lost | Unknown | Rapid | [View](https://www.chess.com/game/live/191119144820) |
-| 2026-12-28 | tibagnes | 1280 | ⚪ | ❌ Lost | Unknown | Rapid | [View](https://www.chess.com/game/live/191118243502) |
 
 
 ## Quick Stats from Recent Games
 
-- **Record:** 15W / 5L / 0D
-- **Win rate:** 75.0%
-- **Most faced:** tibagnes (8 games)
+- **Record:** 17W / 3L / 0D
+- **Win rate:** 85.0%
+- **Most faced:** tibagnes (6 games)

@@ -1,6 +1,6 @@
 {
-  "total_games": 1596,
-  "last_update": "2026-12-31T06:06:06.325238",
+  "total_games": 1598,
+  "last_update": "2027-01-01T06:06:13.255626",
   "games_index": [
     {
       "index": 0,
@@ -17557,6 +17557,28 @@
       "opening": "A40: Modern Defense with 1 d4 2.Bf4",
       "time_control": "600",
       "url": "https://www.chess.com/game/live/191295008996"
+    },
+    {
+      "index": 1596,
+      "date": "2026.12.31",
+      "opponent": "GeoffBond7",
+      "white": "sergioquesadas",
+      "black": "GeoffBond7",
+      "result": "unknown",
+      "opening": "D00: Queens Pawn Opening Accelerated London System 2...c6 3.e3 Bf5",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191385384892"
+    },
+    {
+      "index": 1597,
+      "date": "2026.12.31",
+      "opponent": "1looktwice",
+      "white": "1looktwice",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "C20: Kings Pawn Opening 1...e5",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191388256856"
     }
   ]
 }

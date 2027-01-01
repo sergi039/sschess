@@ -1,7 +1,7 @@
 {
   "username": "sergioquesadas",
-  "total_games": 1596,
-  "analysis_date": "2026-12-31T06:06:06.262984",
+  "total_games": 1598,
+  "analysis_date": "2027-01-01T06:06:13.205147",
   "openings": {
     "white": {
       "ECO C43": {
@@ -165,12 +165,12 @@
         "loss_rate": 52.0
       },
       "ECO D00": {
-        "wins": 103,
+        "wins": 104,
         "losses": 65,
         "draws": 4,
-        "total": 172,
-        "win_rate": 59.9,
-        "loss_rate": 37.8
+        "total": 173,
+        "win_rate": 60.1,
+        "loss_rate": 37.6
       },
       "ECO C55": {
         "wins": 1,
@@ -631,12 +631,12 @@
         "loss_rate": 51.5
       },
       "ECO C20": {
-        "wins": 23,
+        "wins": 24,
         "losses": 24,
         "draws": 4,
-        "total": 51,
-        "win_rate": 45.1,
-        "loss_rate": 47.1
+        "total": 52,
+        "win_rate": 46.2,
+        "loss_rate": 46.2
       },
       "ECO D04": {
         "wins": 4,
@@ -1274,11 +1274,11 @@
   },
   "time_controls": {
     "rapid": {
-      "wins": 798,
+      "wins": 800,
       "losses": 726,
       "draws": 59,
-      "total": 1583,
-      "win_rate": 50.4
+      "total": 1585,
+      "win_rate": 50.5
     },
     "daily": {
       "wins": 10,
@@ -1318,7 +1318,7 @@
       }
     ],
     "ending_types": {
-      "win": 808,
+      "win": 810,
       "resigned": 488,
       "checkmated": 153,
       "timeout": 85,
@@ -1332,10 +1332,10 @@
   },
   "rating_progress": {
     "current_ratings": {
-      "rapid": 1370,
+      "rapid": 1386,
       "daily": 1040
     },
-    "total_games_tracked": 1596
+    "total_games_tracked": 1598
   },
   "weaknesses": {
     "identified_weaknesses": [
