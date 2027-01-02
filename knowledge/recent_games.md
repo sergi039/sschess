@@ -4,30 +4,30 @@
 
 | Date | Opponent | Rating | Color | Result | Opening | Time Control | Link |
 |------|----------|--------|-------|--------|---------|--------------|------|
-| 2026-12-31 | 1looktwice | 1357 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191388256856) |
-| 2026-12-31 | GeoffBond7 | 1374 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191385384892) |
-| 2026-12-30 | Nosthadim | 1344 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191295008996) |
-| 2026-12-30 | bangsok | 1325 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191294247394) |
-| 2026-12-29 | 1bodong | 1290 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191205939970) |
-| 2026-12-29 | 1bodong | 1297 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191205172944) |
-| 2026-12-29 | 1bodong | 1304 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191204599536) |
-| 2026-12-29 | 1bodong | 1312 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191203949836) |
-| 2026-12-29 | olanrewajuokuns | 1339 | ⚫ | ❌ Lost | Unknown | Rapid | [View](https://www.chess.com/game/live/191203411902) |
-| 2026-12-29 | gully53 | 1332 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191202270766) |
-| 2026-12-29 | Ndm_776 | 1310 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191185415438) |
-| 2026-12-29 | shankarrag | 1354 | ⚫ | ❌ Lost | Unknown | Rapid | [View](https://www.chess.com/game/live/191153562220) |
-| 2026-12-29 | JP083 | 1310 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191153354748) |
-| 2026-12-28 | biploveschess | 1314 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191124018410) |
-| 2026-12-28 | tibagnes | 1260 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191121237666) |
-| 2026-12-28 | tibagnes | 1267 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191121052150) |
-| 2026-12-28 | tibagnes | 1258 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191120857212) |
-| 2026-12-28 | tibagnes | 1265 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191120438288) |
-| 2026-12-28 | tibagnes | 1272 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191120010856) |
-| 2026-12-28 | tibagnes | 1280 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191119258804) |
+| 2027-01-01 | M_ohsen_db | 1552 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191543515102) |
+| 2027-01-01 | berhanbekteshi | 1502 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191543028926) |
+| 2027-01-01 | Guglie98 | 1525 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191541767468) |
+| 2027-01-01 | Master_Stephane | 1514 | ⚪ | ❌ Lost | Unknown | Rapid | [View](https://www.chess.com/game/live/191541372152) |
+| 2027-01-01 | KRSNA66 | 1488 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191540827858) |
+| 2027-01-01 | balladsallad | 1515 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191539637668) |
+| 2027-01-01 | SAHIL260891 | 1486 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191539134382) |
+| 2027-01-01 | Ananthboss | 1473 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191537058696) |
+| 2027-01-01 | Mizzy006 | 1483 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191536632684) |
+| 2027-01-01 | Tatawin | 1474 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191536316918) |
+| 2027-01-01 | ps471411 | 1493 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191535208422) |
+| 2027-01-01 | Milanakb47 | 1480 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191534445276) |
+| 2027-01-01 | Deggy8 | 1443 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191534091320) |
+| 2027-01-01 | ACrazyBanana | 1494 | ⚪ | ❌ Lost | Unknown | Rapid | [View](https://www.chess.com/game/live/191533200418) |
+| 2027-01-01 | preethkumar1980 | 1474 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191519789312) |
+| 2027-01-01 | fzy5 | 1450 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191513044602) |
+| 2027-01-01 | gonalono | 1443 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191512919660) |
+| 2027-01-01 | ELSokarry | 1419 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191511867526) |
+| 2027-01-01 | Liskovica | 1452 | ⚪ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191509720922) |
+| 2027-01-01 | Kristijanroadto1500elo | 1421 | ⚫ | ➖ Draw | Unknown | Rapid | [View](https://www.chess.com/game/live/191508543302) |
 
 
 ## Quick Stats from Recent Games
 
-- **Record:** 17W / 3L / 0D
-- **Win rate:** 85.0%
-- **Most faced:** tibagnes (6 games)
+- **Record:** 16W / 3L / 1D
+- **Win rate:** 80.0%
+- **Most faced:** M_ohsen_db (1 games)

@@ -1,6 +1,6 @@
 {
-  "total_games": 1598,
-  "last_update": "2027-01-01T06:06:13.255626",
+  "total_games": 1624,
+  "last_update": "2027-01-02T06:05:20.323891",
   "games_index": [
     {
       "index": 0,
@@ -17579,6 +17579,292 @@
       "opening": "C20: Kings Pawn Opening 1...e5",
       "time_control": "600",
       "url": "https://www.chess.com/game/live/191388256856"
+    },
+    {
+      "index": 1598,
+      "date": "2027.01.01",
+      "opponent": "Battsengel1",
+      "white": "sergioquesadas",
+      "black": "Battsengel1",
+      "result": "unknown",
+      "opening": "A46: Indian Game London System 3...c5 4.e3 cxd4",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191501513708"
+    },
+    {
+      "index": 1599,
+      "date": "2027.01.01",
+      "opponent": "Battsengel1",
+      "white": "Battsengel1",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "C20: Kings Pawn Opening 1...e5",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191501935094"
+    },
+    {
+      "index": 1600,
+      "date": "2027.01.01",
+      "opponent": "Battsengel1",
+      "white": "sergioquesadas",
+      "black": "Battsengel1",
+      "result": "unknown",
+      "opening": "A45: Indian Game 2.Bf4 e6 3.e3 c5 4.c3",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191502631446"
+    },
+    {
+      "index": 1601,
+      "date": "2027.01.01",
+      "opponent": "Battsengel1",
+      "white": "Battsengel1",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "C44: Ponziani Opening Jaenisch Counterattack",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191503570858"
+    },
+    {
+      "index": 1602,
+      "date": "2027.01.01",
+      "opponent": "Battsengel1",
+      "white": "sergioquesadas",
+      "black": "Battsengel1",
+      "result": "unknown",
+      "opening": "A45: Indian Game 2.Bf4 e6 3.e3",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191504020100"
+    },
+    {
+      "index": 1603,
+      "date": "2027.01.01",
+      "opponent": "Odany",
+      "white": "sergioquesadas",
+      "black": "Odany",
+      "result": "unknown",
+      "opening": "A45: Indian Game 2.Bf4 g6 3.e3 Bg7",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191508034014"
+    },
+    {
+      "index": 1604,
+      "date": "2027.01.01",
+      "opponent": "Kristijanroadto1500elo",
+      "white": "Kristijanroadto1500elo",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "C58: Italian Game Knight Attack Polerio Bishop Check Line 6...Bd7 7.Qe2",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191508543302"
+    },
+    {
+      "index": 1605,
+      "date": "2027.01.01",
+      "opponent": "Liskovica",
+      "white": "sergioquesadas",
+      "black": "Liskovica",
+      "result": "unknown",
+      "opening": "D02: Queens Pawn Opening Zukertort Variation...3.Bf4 Bf5 4.e3 e6",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191509720922"
+    },
+    {
+      "index": 1606,
+      "date": "2027.01.01",
+      "opponent": "ELSokarry",
+      "white": "sergioquesadas",
+      "black": "ELSokarry",
+      "result": "unknown",
+      "opening": "A40: Englund Gambit 2.dxe5",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191511867526"
+    },
+    {
+      "index": 1607,
+      "date": "2027.01.01",
+      "opponent": "gonalono",
+      "white": "gonalono",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "E32: Nimzo Indian Defense Classical Variation...5.Nf3 d5 6.cxd5 exd5",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191512919660"
+    },
+    {
+      "index": 1608,
+      "date": "2027.01.01",
+      "opponent": "fzy5",
+      "white": "fzy5",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "A20: English Opening Kings English Variation 2.d3 Nf6",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191513044602"
+    },
+    {
+      "index": 1609,
+      "date": "2027.01.01",
+      "opponent": "preethkumar1980",
+      "white": "preethkumar1980",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "C47: Four Knights Game Scotch Variation Accepted 5.Nxd4",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191519789312"
+    },
+    {
+      "index": 1610,
+      "date": "2027.01.01",
+      "opponent": "ACrazyBanana",
+      "white": "sergioquesadas",
+      "black": "ACrazyBanana",
+      "result": "unknown",
+      "opening": "C00: French Defense Knight Variation 2...d5 3.exd5 exd5",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191533200418"
+    },
+    {
+      "index": 1611,
+      "date": "2027.01.01",
+      "opponent": "Deggy8",
+      "white": "sergioquesadas",
+      "black": "Deggy8",
+      "result": "unknown",
+      "opening": "A48: Torre Attack Fianchetto Defense 4.Nbd2 O O 5.e4 d6 6.Bd3",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191534091320"
+    },
+    {
+      "index": 1612,
+      "date": "2027.01.01",
+      "opponent": "Milanakb47",
+      "white": "sergioquesadas",
+      "black": "Milanakb47",
+      "result": "unknown",
+      "opening": "C40: Kings Pawn Opening Kings Knight Variation",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191534445276"
+    },
+    {
+      "index": 1613,
+      "date": "2027.01.01",
+      "opponent": "ps471411",
+      "white": "ps471411",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "C22: Center Game Accepted Normal Variation",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191535208422"
+    },
+    {
+      "index": 1614,
+      "date": "2027.01.01",
+      "opponent": "Tatawin",
+      "white": "Tatawin",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "C47: Four Knights Game Scotch Variation 4...Bb4",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191536316918"
+    },
+    {
+      "index": 1615,
+      "date": "2027.01.01",
+      "opponent": "Mizzy006",
+      "white": "sergioquesadas",
+      "black": "Mizzy006",
+      "result": "unknown",
+      "opening": "C54: Giuoco Piano Game Center Attack Greco Gambit",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191536632684"
+    },
+    {
+      "index": 1616,
+      "date": "2027.01.01",
+      "opponent": "Ananthboss",
+      "white": "Ananthboss",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "C55: Italian Game Two Knights Modern Bishops Opening 4...d5 5.exd5",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191537058696"
+    },
+    {
+      "index": 1617,
+      "date": "2027.01.01",
+      "opponent": "SAHIL260891",
+      "white": "sergioquesadas",
+      "black": "SAHIL260891",
+      "result": "unknown",
+      "opening": "C41: Philidor Defense 3.Bc4 Nf6",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191539134382"
+    },
+    {
+      "index": 1618,
+      "date": "2027.01.01",
+      "opponent": "balladsallad",
+      "white": "balladsallad",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "C30: Kings Gambit Declined Queens Knight Defense 3.Nf3",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191539637668"
+    },
+    {
+      "index": 1619,
+      "date": "2027.01.01",
+      "opponent": "KRSNA66",
+      "white": "sergioquesadas",
+      "black": "KRSNA66",
+      "result": "unknown",
+      "opening": "B30: Sicilian Defense Old Sicilian Variation 3.Bc4 e6",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191540827858"
+    },
+    {
+      "index": 1620,
+      "date": "2027.01.01",
+      "opponent": "Master_Stephane",
+      "white": "sergioquesadas",
+      "black": "Master_Stephane",
+      "result": "unknown",
+      "opening": "C50: Italian Game",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191541372152"
+    },
+    {
+      "index": 1621,
+      "date": "2027.01.01",
+      "opponent": "Guglie98",
+      "white": "Guglie98",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "C55: Italian Game Two Knights Defense 4.O O",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191541767468"
+    },
+    {
+      "index": 1622,
+      "date": "2027.01.01",
+      "opponent": "berhanbekteshi",
+      "white": "berhanbekteshi",
+      "black": "sergioquesadas",
+      "result": "unknown",
+      "opening": "D07: Queens Gambit Declined Chigorin Defense 3.e3",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191543028926"
+    },
+    {
+      "index": 1623,
+      "date": "2027.01.01",
+      "opponent": "M_ohsen_db",
+      "white": "sergioquesadas",
+      "black": "M_ohsen_db",
+      "result": "unknown",
+      "opening": "C50: Italian Game",
+      "time_control": "600",
+      "url": "https://www.chess.com/game/live/191543515102"
     }
   ]
 }

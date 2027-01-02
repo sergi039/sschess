@@ -1,6 +1,6 @@
 {
-  "total_games_analyzed": 1598,
-  "date_generated": "2027-01-01T06:06:13.279249",
+  "total_games_analyzed": 1624,
+  "date_generated": "2027-01-02T06:05:20.340885",
   "weaknesses": {
     "identified_weaknesses": [
       {
@@ -39,7 +39,7 @@
         "loss_rate": 66.7
       }
     ],
-    "total_issues": 40
+    "total_issues": 39
   },
   "opening_performance": {
     "white": {
@@ -52,12 +52,12 @@
         "loss_rate": 50.0
       },
       "ECO A40": {
-        "wins": 47,
+        "wins": 48,
         "losses": 33,
         "draws": 3,
-        "total": 83,
-        "win_rate": 56.6,
-        "loss_rate": 39.8
+        "total": 84,
+        "win_rate": 57.1,
+        "loss_rate": 39.3
       },
       "ECO C21": {
         "wins": 1,
@@ -109,19 +109,19 @@
       },
       "ECO C50": {
         "wins": 13,
-        "losses": 9,
-        "draws": 1,
-        "total": 23,
-        "win_rate": 56.5,
-        "loss_rate": 39.1
+        "losses": 10,
+        "draws": 2,
+        "total": 25,
+        "win_rate": 52.0,
+        "loss_rate": 40.0
       },
       "ECO C41": {
-        "wins": 21,
+        "wins": 22,
         "losses": 22,
         "draws": 0,
-        "total": 43,
-        "win_rate": 48.8,
-        "loss_rate": 51.2
+        "total": 44,
+        "win_rate": 50.0,
+        "loss_rate": 50.0
       },
       "ECO B13": {
         "wins": 2,
@@ -132,20 +132,20 @@
         "loss_rate": 60.0
       },
       "ECO C40": {
-        "wins": 19,
+        "wins": 20,
         "losses": 11,
         "draws": 2,
-        "total": 32,
-        "win_rate": 59.4,
-        "loss_rate": 34.4
+        "total": 33,
+        "win_rate": 60.6,
+        "loss_rate": 33.3
       },
       "ECO D02": {
-        "wins": 23,
+        "wins": 24,
         "losses": 13,
         "draws": 2,
-        "total": 38,
-        "win_rate": 60.5,
-        "loss_rate": 34.2
+        "total": 39,
+        "win_rate": 61.5,
+        "loss_rate": 33.3
       },
       "ECO B10": {
         "wins": 5,
@@ -164,12 +164,12 @@
         "loss_rate": 60.0
       },
       "ECO B30": {
-        "wins": 2,
+        "wins": 3,
         "losses": 3,
         "draws": 0,
-        "total": 5,
-        "win_rate": 40.0,
-        "loss_rate": 60.0
+        "total": 6,
+        "win_rate": 50.0,
+        "loss_rate": 50.0
       },
       "ECO B00": {
         "wins": 13,
@@ -229,11 +229,11 @@
       },
       "ECO C00": {
         "wins": 12,
-        "losses": 5,
+        "losses": 6,
         "draws": 0,
-        "total": 17,
-        "win_rate": 70.6,
-        "loss_rate": 29.4
+        "total": 18,
+        "win_rate": 66.7,
+        "loss_rate": 33.3
       },
       "ECO C30": {
         "wins": 0,
@@ -484,12 +484,12 @@
         "loss_rate": 0.0
       },
       "ECO A45": {
-        "wins": 25,
+        "wins": 28,
         "losses": 26,
         "draws": 0,
-        "total": 51,
-        "win_rate": 49.0,
-        "loss_rate": 51.0
+        "total": 54,
+        "win_rate": 51.9,
+        "loss_rate": 48.1
       },
       "ECO C25": {
         "wins": 1,
@@ -500,12 +500,12 @@
         "loss_rate": 50.0
       },
       "ECO A46": {
-        "wins": 1,
+        "wins": 2,
         "losses": 2,
         "draws": 0,
-        "total": 3,
-        "win_rate": 33.3,
-        "loss_rate": 66.7
+        "total": 4,
+        "win_rate": 50.0,
+        "loss_rate": 50.0
       },
       "ECO C01": {
         "wins": 0,
@@ -532,12 +532,12 @@
         "loss_rate": 80.0
       },
       "ECO A48": {
-        "wins": 3,
+        "wins": 4,
         "losses": 4,
         "draws": 1,
-        "total": 8,
-        "win_rate": 37.5,
-        "loss_rate": 50.0
+        "total": 9,
+        "win_rate": 44.4,
+        "loss_rate": 44.4
       },
       "ECO A80": {
         "wins": 1,
@@ -602,6 +602,14 @@
         "total": 2,
         "win_rate": 50.0,
         "loss_rate": 50.0
+      },
+      "ECO C54": {
+        "wins": 1,
+        "losses": 0,
+        "draws": 0,
+        "total": 1,
+        "win_rate": 100.0,
+        "loss_rate": 0.0
       }
     },
     "black": {
@@ -638,12 +646,12 @@
         "loss_rate": 53.8
       },
       "ECO C44": {
-        "wins": 10,
+        "wins": 11,
         "losses": 9,
         "draws": 0,
-        "total": 19,
-        "win_rate": 52.6,
-        "loss_rate": 47.4
+        "total": 20,
+        "win_rate": 55.0,
+        "loss_rate": 45.0
       },
       "ECO D00": {
         "wins": 18,
@@ -670,12 +678,12 @@
         "loss_rate": 51.5
       },
       "ECO C20": {
-        "wins": 24,
+        "wins": 25,
         "losses": 24,
         "draws": 4,
-        "total": 52,
-        "win_rate": 46.2,
-        "loss_rate": 46.2
+        "total": 53,
+        "win_rate": 47.2,
+        "loss_rate": 45.3
       },
       "ECO D04": {
         "wins": 4,
@@ -695,11 +703,11 @@
       },
       "ECO C22": {
         "wins": 8,
-        "losses": 4,
+        "losses": 5,
         "draws": 0,
-        "total": 12,
-        "win_rate": 66.7,
-        "loss_rate": 33.3
+        "total": 13,
+        "win_rate": 61.5,
+        "loss_rate": 38.5
       },
       "ECO C41": {
         "wins": 1,
@@ -718,12 +726,12 @@
         "loss_rate": 0.0
       },
       "ECO C47": {
-        "wins": 32,
+        "wins": 34,
         "losses": 27,
         "draws": 7,
-        "total": 66,
-        "win_rate": 48.5,
-        "loss_rate": 40.9
+        "total": 68,
+        "win_rate": 50.0,
+        "loss_rate": 39.7
       },
       "ECO C25": {
         "wins": 6,
@@ -766,20 +774,20 @@
         "loss_rate": 50.0
       },
       "ECO C30": {
-        "wins": 7,
+        "wins": 8,
         "losses": 8,
         "draws": 0,
-        "total": 15,
-        "win_rate": 46.7,
-        "loss_rate": 53.3
+        "total": 16,
+        "win_rate": 50.0,
+        "loss_rate": 50.0
       },
       "ECO C55": {
-        "wins": 24,
+        "wins": 26,
         "losses": 37,
         "draws": 1,
-        "total": 62,
-        "win_rate": 38.7,
-        "loss_rate": 59.7
+        "total": 64,
+        "win_rate": 40.6,
+        "loss_rate": 57.8
       },
       "ECO B02": {
         "wins": 5,
@@ -806,12 +814,12 @@
         "loss_rate": 50.0
       },
       "ECO A20": {
-        "wins": 2,
+        "wins": 3,
         "losses": 2,
         "draws": 0,
-        "total": 4,
-        "win_rate": 50.0,
-        "loss_rate": 50.0
+        "total": 5,
+        "win_rate": 60.0,
+        "loss_rate": 40.0
       },
       "ECO C42": {
         "wins": 12,
@@ -926,12 +934,12 @@
         "loss_rate": 75.0
       },
       "ECO D07": {
-        "wins": 2,
+        "wins": 3,
         "losses": 3,
         "draws": 0,
-        "total": 5,
-        "win_rate": 40.0,
-        "loss_rate": 60.0
+        "total": 6,
+        "win_rate": 50.0,
+        "loss_rate": 50.0
       },
       "ECO C62": {
         "wins": 4,
@@ -1294,14 +1302,22 @@
         "loss_rate": 0.0
       },
       "ECO C58": {
-        "wins": 1,
+        "wins": 2,
         "losses": 1,
         "draws": 0,
-        "total": 2,
-        "win_rate": 50.0,
-        "loss_rate": 50.0
+        "total": 3,
+        "win_rate": 66.7,
+        "loss_rate": 33.3
       },
       "ECO A09": {
+        "wins": 1,
+        "losses": 0,
+        "draws": 0,
+        "total": 1,
+        "win_rate": 100.0,
+        "loss_rate": 0.0
+      },
+      "ECO E32": {
         "wins": 1,
         "losses": 0,
         "draws": 0,
@@ -1313,11 +1329,11 @@
   },
   "time_control_stats": {
     "rapid": {
-      "wins": 800,
-      "losses": 726,
-      "draws": 59,
-      "total": 1585,
-      "win_rate": 50.5
+      "wins": 822,
+      "losses": 729,
+      "draws": 60,
+      "total": 1611,
+      "win_rate": 51.0
     },
     "daily": {
       "wins": 10,
